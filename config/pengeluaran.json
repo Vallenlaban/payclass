@@ -1,0 +1,22 @@
+[
+    {
+        "tanggal": "2025-12-28",
+        "keterangan": "Spidol",
+        "biaya": "10000"
+    },
+    {
+        "tanggal": "2025-12-29",
+        "keterangan": "Penghapus",
+        "biaya": "10000"
+    },
+    {
+        "tanggal": "2026-01-01",
+        "keterangan": "Kertas folio",
+        "biaya": "2000"
+    },
+    {
+        "tanggal": "2026-02-02",
+        "keterangan": "Kertas HVS",
+        "biaya": "2000"
+    }
+]

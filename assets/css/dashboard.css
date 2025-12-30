@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+    --primary-purple: #5e35b1;
+    --dark-purple: #4527a0;
+    --light-purple: #d1c4e9;
+    --bg-color: #f3e5f5;
+    --text-white: #ffffff;
+    --card-bg: #673ab7;
+    --header-bg-start: #311b92;
+    --header-bg-end: #512da8;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+}
+
+/* Header */
+.main-header {
+    background: linear-gradient(180deg, var(--header-bg-start), var(--header-bg-end));
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    min-height: 80px;
+}
+
+.profile-btn {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 24px;
+    border: 2px solid #fff;
+    z-index: 10;
+}
+
+.header-title-container {
+    flex-grow: 1;
+    text-align: center;
+    position: absolute;
+    left: 0;
+    width: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none; /* Let clicks pass through to profile button */
+}
+
+.header-title {
+    font-family: 'Luckiest Guy', cursive;
+    color: white;
+    font-size: 3rem;
+    text-shadow: 2px 2px 0px #000;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+/* Content Container */
+.content-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Info Cards */
+.info-cards {
+    display: flex;
+    gap: 15px;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.info-card {
+    background-color: var(--card-bg);
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    flex: 1;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 100px;
+}
+
+.info-card h3 {
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin: 0 0 10px 0;
+    opacity: 0.9;
+}
+
+.info-card .value {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.action-btn {
+    background-color: #512da8; /* Slightly darker than card for contrast */
+    color: white;
+    border: none;
+    padding: 18px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    text-align: center;
+    transition: transform 0.1s, background-color 0.2s;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+}
+
+.action-btn:hover {
+    background-color: #4527a0;
+    transform: translateY(-2px);
+}
+
+.action-btn:active {
+    transform: translateY(0);
+}
+
+/* Profile Modal & Others */
+.profile-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-modal.show {
+    display: flex;
+}
+
+.profile-content {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Tables and Inner Pages */
+.page-container {
+    display: none;
+    padding: 20px;
+    background-color: var(--bg-color);
+    min-height: 100vh;
+}
+
+.back-button {
+    background-color: var(--primary-purple);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+th {
+    background-color: var(--primary-purple);
+    color: white;
+    padding: 12px;
+    font-weight: 500;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .header-title {
+        font-size: 2.2rem;
+    }
+    
+    .info-cards {
+        flex-direction: row; /* Keep row even on small screens to match design pattern usually */
+        flex-wrap: nowrap;
+        gap: 10px;
+    }
+    
+    .info-card {
+        padding: 10px;
+        min-height: 80px;
+    }
+
+    .info-card h3 {
+        font-size: 0.8rem;
+    }
+
+    .info-card .value {
+        font-size: 1rem;
+    }
+}
