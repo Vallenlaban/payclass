@@ -4,6 +4,6 @@ dist/
 coverage/
 .DS_Store
 *.log
-.env
-.env.*
-!.env.example
+
+# Repo ini dibuat agar semua file dapat terlihat di GitHub
+# File .env dan folder upload juga ikut masuk ke repo
