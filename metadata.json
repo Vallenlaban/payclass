@@ -1,0 +1,6 @@
+{
+  "name": "CreatorIQ",
+  "description": "The Premium AI Assistant for YouTube Creators",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
