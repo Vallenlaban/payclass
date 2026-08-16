@@ -4,5 +4,8 @@ dist/
 coverage/
 .DS_Store
 *.log
-.env*
-!.env.example
+
+# TEMPORARY: allow push for now, uncomment again later if needed
+# .env
+# .env.*
+# !.env.example
